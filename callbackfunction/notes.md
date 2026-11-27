@@ -5,9 +5,9 @@
 
 - A callback function is just a function which is been passed into another function 
 
-- `that will be called later`
+- **that will be called later**
 
-- `a callback function is declared with two accepting parameters` 
+- a callback function is declared with `two accepting parameters` 
 
 - two functions will be required to complete the cycle of callback functions 
 
@@ -17,7 +17,7 @@
 
 - *B will consume A's callback qualities*
 
-- `But the cycle would be complete when A is called and B is passed in A` 
+- **But the cycle would be complete when `A is called and B is passed in A`**
 
 ```Javascript 
 
